@@ -4,28 +4,29 @@
 # Every version below was checked against the npm registry on 2026-10-23.
 catalog:
   # App runtime
-  nuxt: ^4.6.2
-  vue: ^3.5.44
-  '@nuxtjs/color-mode': ^4.0.1
+  nuxt: ^4.7.1
+  vue: ^3.5.47
+  '@nuxtjs/color-mode': ^4.2.0
   # Styling
-  tailwindcss: ^4.3.3
-  '@tailwindcss/vite': ^4.3.3
+  tailwindcss: ^4.3.5
+  '@tailwindcss/vite': ^4.3.5
   # Cloudflare Workers
-  wrangler: ^4.152.0
+  wrangler: ^4.173.1
   # Tooling
-  oxlint: ^1.89.0
-  oxfmt: ^0.74.0
-  vite-plus: ^1.4.0
-  # Classic TypeScript 6: vue-tsc patches the JS compiler, which the native
-  # TypeScript 7 does not ship. Move to 7.x when vue-tsc supports it.
+  oxlint: ^1.97.0
+  oxfmt: ^0.82.0
+  vite-plus: ^1.10.0
+  # TypeScript 7.x is the native port and ships no JS compiler API, so vue-tsc
+  # cannot run on it. Hold 6.0.3 until vue-tsc supports TS 7.
+  # https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/
   typescript: ^6.0.3
-  vue-tsc: ^3.3.13
-  '@types/node': ^26.6.5
+  vue-tsc: ^3.4.1
+  '@types/node': ^26.6.12
   # Git hooks
   husky: ^9.1.7
-  lint-staged: ^17.6.0
-  '@commitlint/cli': ^21.2.4
-  '@commitlint/config-conventional': ^21.2.4
+  lint-staged: ^17.7.0
+  '@commitlint/cli': ^21.3.0
+  '@commitlint/config-conventional': ^21.3.0
 
 # Nuxt 4.5+ runs on unhead v3. Keep one copy on the release that fixed the
 # Cloudflare preset build break (nuxt/nuxt#35670).
