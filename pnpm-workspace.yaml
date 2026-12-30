@@ -15,7 +15,7 @@ catalog:
   # Tooling
   oxlint: ^1.97.0
   oxfmt: ^0.82.0
-  vite-plus: ^1.10.0
+  vite-plus: ^1.12.0
   # TypeScript 7.x is the native port and ships no JS compiler API, so vue-tsc
   # cannot run on it. Hold 6.0.3 until vue-tsc supports TS 7.
   # https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/
